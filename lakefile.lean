@@ -7,31 +7,31 @@ package «calc-chat» where
 
 require «termcolor-terminal» from git
   "https://github.com/jonaprieto/lean-termcolor-terminal.git"
-  @ "v0.3.9"
+  @ "v0.3.10"
 
 require «termcolor-widgets» from git
   "https://github.com/jonaprieto/lean-termcolor-widgets.git"
-  @ "v0.1.16"
+  @ "v0.1.17"
 
 require «termcolor-diagnostics» from git
   "https://github.com/jonaprieto/lean-termcolor-diagnostics.git"
-  @ "v0.1.19"
+  @ "v0.1.20"
 
 require «grip» from git
   "https://github.com/jonaprieto/lean-grip.git"
-  @ "v0.4.3"
+  @ "v0.4.4"
 
 require «grip-diagnostics» from git
   "https://github.com/jonaprieto/lean-grip-diagnostics.git"
-  @ "v0.2.11"
+  @ "v0.2.12"
 
 require «termcolor-repl» from git
   "https://github.com/jonaprieto/lean-termcolor-repl.git"
-  @ "v0.8.10"
+  @ "v0.8.11"
 
 require argus from git
   "https://github.com/jonaprieto/lean-argus.git"
-  @ "v0.5.8"
+  @ "v0.5.9"
 
 @[default_target]
 lean_lib «Calc» where
